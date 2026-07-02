@@ -1595,8 +1595,8 @@ volumePermissions:
   ##
   image:
     registry: docker.io
-    repository: bitnami/os-shell
-    tag: 12-debian-12-r40
+    repository: soldevelo/os-shell
+    tag: 12-debian-12-r3
     digest: ""
     pullPolicy: IfNotPresent
     ## Optionally specify an array of imagePullSecrets.
@@ -1704,8 +1704,8 @@ metrics:
   ##
   image:
     registry: docker.io
-    repository: bitnami/postgres-exporter
-    tag: 0.17.1-debian-12-r2
+    repository: soldevelo/postgres-exporter
+    tag: 0.17.1-debian-12-r0
     digest: ""
     pullPolicy: IfNotPresent
     ## Optionally specify an array of imagePullSecrets.

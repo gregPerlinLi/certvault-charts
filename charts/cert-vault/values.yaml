@@ -322,8 +322,8 @@ postgresql:
     enabled: true
     image:
       registry: docker.io
-      repository: bitnamilegacy/postgres-exporter
-      tag: 0.17.1-debian-12-r2
+      repository: soldevelo/postgres-exporter
+      tag: 0.17.1-debian-12-r0
     serviceMonitor:
       enabled: false
   external:
