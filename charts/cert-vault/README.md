@@ -6,8 +6,8 @@ This Helm chart deploys the **CertVault** self-sign certificate management platf
 
 - **Chart Name**: `cert-vault`
 - **Description**: A Helm chart for CertVault self-signed SSL certificate management platform backend server.
-- **Version**: `3.0.2`
-- **App Version**: `3.0.2`
+- **Version**: `3.0.5`
+- **App Version**: `3.0.5`
 
 ## Prerequisites
 
@@ -104,6 +104,10 @@ The following table lists the configurable parameters of the CertVault chart and
 | `nodeSelector`                              | Node Selector configuration                                           | See `values.yaml`          |
 | `nodeAffinity`                              | Node Affinity configuration                                           | See `values.yaml`          |
 | `podAffinity`                               | Pod Affinity configuration                                            | See `values.yaml`          |
+
+### OIDC providers
+
+Only providers with `enabled: true` are rendered; removing or disabling a provider removes it on the next `helm upgrade`. The OIDC configuration and all passwords/keys are stored in a Secret, and the Deployment carries a checksum of it, so pods restart automatically whenever they change.
 
 ## Dependencies
 
