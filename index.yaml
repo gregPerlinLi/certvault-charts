@@ -15,6 +15,57 @@ entries:
         - title: User Management
           url: https://raw.githubusercontent.com/gregPerlinLi/CertVault/main/docs/img/Screenshot4.png
     apiVersion: v2
+    appVersion: 3.0.11
+    created: "2026-12-03T02:46:34.915818194Z"
+    dependencies:
+    - condition: redis.internal
+      name: redis
+      repository: https://charts.bitnami.com/bitnami
+      version: 20.11.4
+    - condition: mysql.internal
+      name: mysql
+      repository: https://charts.bitnami.com/bitnami
+      version: 12.3.2
+    - condition: postgresql.internal
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 16.6.0
+    description: A Helm chart for CertVault self-signed SSL certificate management
+      platform backend server.
+    digest: ebb795de05e9e64940675969ae144504eea44a29c0f1387c7755f2e81b0f7d8a
+    home: https://github.com/gregperlinli/cert-vault
+    icon: https://raw.githubusercontent.com/gregPerlinLi/CertVault/refs/heads/main/frontend/public/favicon.svg
+    keywords:
+    - cert-vault
+    - self-sign
+    - certificate
+    - management
+    kubeVersion: '>= 1.20.0-0'
+    maintainers:
+    - email: lihaolin13@outlook.com
+      name: gregPerlinLi
+    name: cert-vault
+    sources:
+    - https://github.com/gregperlinli/cert-vault
+    - https://github.com/gregperlinli/certvault-charts
+    type: application
+    urls:
+    - https://github.com/gregPerlinLi/certvault-charts/releases/download/cert-vault-3.0.11/cert-vault-3.0.11.tgz
+    version: 3.0.11
+  - annotations:
+      artifacthub.io/links: |
+        - name: support
+          url: https://github.com/gregPerlinLi/CertVault/issues
+      artifacthub.io/screenshots: |-
+        - title: Dashboard
+          url: https://raw.githubusercontent.com/gregPerlinLi/CertVault/main/docs/img/Screenshot2.png
+        - title: CA Certificate Management
+          url: https://raw.githubusercontent.com/gregPerlinLi/CertVault/main/docs/img/Screenshot1.png
+        - title: SSL Certificate Management
+          url: https://raw.githubusercontent.com/gregPerlinLi/CertVault/main/docs/img/Screenshot3.png
+        - title: User Management
+          url: https://raw.githubusercontent.com/gregPerlinLi/CertVault/main/docs/img/Screenshot4.png
+    apiVersion: v2
     appVersion: 3.0.10
     created: "2026-12-02T08:03:34.789292003Z"
     dependencies:
@@ -4482,4 +4533,4 @@ entries:
     urls:
     - https://github.com/gregPerlinLi/certvault-charts/releases/download/cert-vault-0.0.1/cert-vault-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-02T08:03:34.789921905Z"
+generated: "2026-12-03T02:46:34.916155347Z"
