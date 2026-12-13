@@ -6,8 +6,8 @@ This Helm chart deploys the **CertVault** self-sign certificate management platf
 
 - **Chart Name**: `cert-vault`
 - **Description**: A Helm chart for CertVault self-signed SSL certificate management platform backend server.
-- **Version**: `3.0.29`
-- **App Version**: `3.0.29`
+- **Version**: `3.0.30`
+- **App Version**: `3.0.30`
 
 ## Prerequisites
 
