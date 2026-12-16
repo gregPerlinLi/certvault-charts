@@ -9,8 +9,8 @@ keywords:
   - certificate
   - management
 type: application
-version: 3.0.33
-appVersion: "3.0.33"
+version: 3.1.0
+appVersion: "3.1.0"
 kubeVersion: ">= 1.20.0-0"
 maintainers:
   - email: lihaolin13@outlook.com
