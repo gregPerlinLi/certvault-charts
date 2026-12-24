@@ -6,8 +6,8 @@ This Helm chart deploys the **CertVault** self-sign certificate management platf
 
 - **Chart Name**: `cert-vault`
 - **Description**: A Helm chart for CertVault self-signed SSL certificate management platform backend server.
-- **Version**: `3.8.8`
-- **App Version**: `3.8.8`
+- **Version**: `3.8.9`
+- **App Version**: `3.8.9`
 
 ## Prerequisites
 
@@ -76,6 +76,7 @@ The following table lists the configurable parameters of the CertVault chart and
 | `encrypt.rsa.key`                           | RSA encryption configuration                                          | See `values.yaml`          |
 | `auth.jwt` | Access token signing key, lifetime and issuer | See `values.yaml` |
 | `auth.refreshToken` | Refresh token lifetime and cookie (`cookieSecure`, `cookieName`, `cookieSameSite`) | See `values.yaml` |
+| `auth.session.retentionDays` | Days to keep records of ended login sessions, `0` keeps them forever | `90` |
 | `auth.cors.allowedOrigins` | Comma separated allowed CORS origins, empty disables CORS | `""` |
 | `auth.oauthSuccessRedirect` | Where the browser goes after a successful OIDC login | `/` |
 | `apiDocs.enabled`                           | Enable Swagger UI                                                     | `true`                     |
