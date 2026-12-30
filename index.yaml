@@ -15,6 +15,53 @@ entries:
         - title: AI clients (MCP)
           url: https://raw.githubusercontent.com/gregPerlinLi/CertVault/main/docs/img/readme/mcp.en.webp
     apiVersion: v2
+    appVersion: 4.1.4
+    created: "2026-12-30T03:41:41.638374127Z"
+    dependencies:
+    - condition: mysql.internal
+      name: mysql
+      repository: https://charts.bitnami.com/bitnami
+      version: 12.3.2
+    - condition: postgresql.internal
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 16.6.0
+    description: A Helm chart for CertVault self-signed SSL certificate management
+      platform backend server.
+    digest: 57a9f8e11a0f2ecef92e5ec4c031e680adbe8304510fb446f59853c552b79560
+    home: https://github.com/gregperlinli/cert-vault
+    icon: https://raw.githubusercontent.com/gregPerlinLi/CertVault/refs/heads/main/frontend/public/favicon.svg
+    keywords:
+    - cert-vault
+    - self-sign
+    - certificate
+    - management
+    kubeVersion: '>= 1.20.0-0'
+    maintainers:
+    - email: lihaolin13@outlook.com
+      name: gregPerlinLi
+    name: cert-vault
+    sources:
+    - https://github.com/gregperlinli/cert-vault
+    - https://github.com/gregperlinli/certvault-charts
+    type: application
+    urls:
+    - https://github.com/gregPerlinLi/certvault-charts/releases/download/cert-vault-4.1.4/cert-vault-4.1.4.tgz
+    version: 4.1.4
+  - annotations:
+      artifacthub.io/links: |
+        - name: support
+          url: https://github.com/gregPerlinLi/CertVault/issues
+      artifacthub.io/screenshots: |-
+        - title: Dashboard
+          url: https://raw.githubusercontent.com/gregPerlinLi/CertVault/main/docs/img/readme/dashboard.en.webp
+        - title: SSL certificates
+          url: https://raw.githubusercontent.com/gregPerlinLi/CertVault/main/docs/img/readme/certificates.en.webp
+        - title: Certificate chain
+          url: https://raw.githubusercontent.com/gregPerlinLi/CertVault/main/docs/img/readme/chain.en.webp
+        - title: AI clients (MCP)
+          url: https://raw.githubusercontent.com/gregPerlinLi/CertVault/main/docs/img/readme/mcp.en.webp
+    apiVersion: v2
     appVersion: 4.1.3
     created: "2026-12-30T02:59:55.923816666Z"
     dependencies:
@@ -5524,4 +5571,4 @@ entries:
     urls:
     - https://github.com/gregPerlinLi/certvault-charts/releases/download/cert-vault-0.0.1/cert-vault-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-30T02:59:55.92408232Z"
+generated: "2026-12-30T03:41:41.638692448Z"
